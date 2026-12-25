@@ -1,0 +1,258 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #260812, #590f27, #260812);
+    color: #fff5e9;
+    overflow-x: hidden;
+}
+
+body::before {
+    content: "♡";
+    position: fixed;
+    top: 5%;
+    left: 5%;
+    font-size: 100px;
+    color: rgba(220, 173, 105, 0.08);
+    pointer-events: none;
+}
+
+.contenedor {
+    width: 100%;
+    min-height: 100vh;
+    padding: 35px 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.portada,
+.galeria {
+    width: 100%;
+    max-width: 950px;
+    text-align: center;
+    padding: 55px 30px;
+    border: 2px solid #c9a45e;
+    border-radius: 20px;
+    background: linear-gradient(
+        145deg,
+        rgba(91, 18, 43, 0.95),
+        rgba(38, 8, 18, 0.98)
+    );
+    box-shadow: 0 0 35px rgba(218, 173, 94, 0.18);
+    position: relative;
+    animation: aparecer 1.2s ease;
+}
+
+.adorno {
+    color: #e6c47d;
+    font-size: 35px;
+    margin-bottom: 20px;
+}
+
+.subtitulo {
+    color: #e7c77e;
+    letter-spacing: 4px;
+    font-size: 12px;
+    margin-bottom: 20px;
+}
+
+h1 {
+    font-family: 'Great Vibes', cursive;
+    color: #f2d18a;
+    font-size: clamp(45px, 8vw, 75px);
+    font-weight: normal;
+    margin-bottom: 20px;
+}
+
+.separador {
+    color: #e8c77f;
+    font-size: 35px;
+    margin: 15px 0;
+}
+
+.mensaje {
+    max-width: 650px;
+    margin: 20px auto;
+    line-height: 1.9;
+    font-size: 16px;
+    color: #f7e6d5;
+}
+
+.portada h2,
+.galeria h2 {
+    color: #edce8c;
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(22px, 4vw, 32px);
+    margin: 20px 0;
+}
+
+.versiculo {
+    margin: 30px auto;
+    color: #e7c77e;
+    font-style: italic;
+    line-height: 1.9;
+}
+
+button {
+    border: 1px solid #f1d28d;
+    background: linear-gradient(135deg, #d9b56d, #a87934);
+    color: #35101b;
+    padding: 14px 28px;
+    border-radius: 30px;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 500;
+    font-size: 14px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.06);
+    box-shadow: 0 0 20px rgba(238, 202, 130, 0.4);
+}
+
+.oculto {
+    display: none;
+}
+
+.galeria {
+    max-width: 1000px;
+}
+
+.introduccion {
+    color: #ead8c7;
+    margin-bottom: 30px;
+    line-height: 1.8;
+}
+
+.marco-foto {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    margin: 25px auto;
+}
+
+.marco-foto img {
+    width: 75%;
+    max-width: 650px;
+    height: 440px;
+    object-fit: contain;
+    background: #18060d;
+    border: 8px solid #d4b36e;
+    border-radius: 10px;
+    box-shadow: 0 0 25px rgba(226, 185, 105, 0.25);
+    transition: opacity 0.3s ease;
+}
+
+.marco-foto button {
+    padding: 12px 16px;
+    font-size: 20px;
+    flex-shrink: 0;
+}
+
+#contador {
+    color: #e7c77e;
+    margin: 15px;
+    font-size: 14px;
+}
+
+#dedicatoria {
+    font-family: 'Great Vibes', cursive;
+    font-size: clamp(25px, 5vw, 36px);
+    color: #f2d18a;
+    margin: 25px auto;
+    line-height: 1.5;
+}
+
+.puntos {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 7px;
+    margin: 20px auto 30px;
+    max-width: 650px;
+}
+
+.punto {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: #79505b;
+}
+
+.punto.activo {
+    background: #e9c77d;
+    transform: scale(1.4);
+}
+
+.final {
+    border-top: 1px solid rgba(222, 185, 110, 0.5);
+    margin-top: 55px;
+    padding-top: 35px;
+}
+
+.final p {
+    max-width: 650px;
+    margin: 20px auto;
+    line-height: 1.9;
+    color: #f2dfcf;
+}
+
+.final h3 {
+    font-family: 'Great Vibes', cursive;
+    font-size: 38px;
+    color: #e9c77d;
+    margin-top: 20px;
+}
+
+#volverInicio {
+    margin-top: 20px;
+}
+
+@keyframes aparecer {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (max-width: 600px) {
+    .portada,
+    .galeria {
+        padding: 35px 15px;
+    }
+
+    .marco-foto {
+        gap: 5px;
+    }
+
+    .marco-foto img {
+        width: 78%;
+        height: 300px;
+        border-width: 5px;
+    }
+
+    .marco-foto button {
+        padding: 10px;
+        font-size: 16px;
+    }
+
+    .subtitulo {
+        letter-spacing: 2px;
+        font-size: 10px;
+    }
+}
